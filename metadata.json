@@ -1,0 +1,6 @@
+{
+  "name": "Eventify",
+  "description": "Discover experiences, book instant QR-code tickets in INR, and manage events with real-time analytics and gate check-in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
