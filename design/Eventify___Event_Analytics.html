@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Analytics — Eventify Organizer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2223613f3c26f75a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-indigo': '#5B4BDB',
+        'electric-purple': '#8067F5',
+        'vibrant-coral': '#FF765E',
+        'soft-white': '#F8F9FC',
+        'dark-navy': '#171A2B',
+        'light-grey': '#E8EAF0',
+        'light-primary': '#5B4BDB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4DFFF',
+        'light-on-primary-container': '#150066',
+        'light-secondary': '#8067F5',
+        'light-on-secondary': '#160050',
+        'light-secondary-container': '#E6DEFF',
+        'light-on-secondary-container': '#1B0062',
+        'light-accent': '#FF765E',
+        'light-on-accent': '#3F0300',
+        'light-accent-container': '#FFEDE9',
+        'light-on-accent-container': '#3F0300',
+        'light-success': '#22A06B',
+        'light-on-success': '#002112',
+        'light-success-container': '#C0FFD8',
+        'light-on-success-container': '#002112',
+        'light-warning': '#D97706',
+        'light-on-warning': '#2A2A2A',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#451A03',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEA',
+        'light-on-error-container': '#410002',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#171A2B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#171A2B',
+        'light-surface-variant': '#F0EFFF',
+        'light-on-surface-variant': '#434659',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#F1F3F9',
+        'light-surface-container-high': '#E8EAF0',
+        'light-outline': '#73768B',
+        'light-outline-variant': '#E8EAF0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Persistent Sidebar -->
+    <aside class="hidden lg:flex flex-col w-64 shrink-0 min-h-screen bg-light-surface border-r border-light-outline-variant">
+      <div class="h-[72px] px-lg flex items-center justify-between border-b border-light-outline-variant">
+        <a href="../landing/EventifyLanding.html" class="flex items-center gap-sm">
+          <div class="w-8 h-8 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Eventify</span>
+        </a>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm px-sm py-xs rounded-full bg-light-primary-container text-light-on-primary-container">Organizer</span>
+      </div>
+
+      <nav aria-label="Organizer Navigation" class="flex-1 p-md flex flex-col gap-xs">
+        <a href="../organizer-overview/OrganizerOverview.html" class="flex items-center gap-md px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+        </a>
+        <a href="../organizer-my-events/MyEvents.html" class="flex items-center gap-md px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">My Events</span>
+        </a>
+        <a href="../organizer-create-event/CreateEvent.html" class="flex items-center gap-md px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_box</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Create Event</span>
+        </a>
+        <a href="../organizer-attendees/ManageAttendees.html" class="flex items-center gap-md px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Attendees</span>
+        </a>
+        <a href="../organizer-qr-scanner/QRScanner.html" class="flex items-center gap-md px-md py-sm rounded-md text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_scanner</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">QR Scanner</span>
+        </a>
+        <a href="../organizer-analytics/EventAnalytics.html" aria-current="page" class="flex items-center gap-md px-md py-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Analytics</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-[72px] bg-light-surface border-b border-light-outline-variant px-md md:px-xl flex items-center justify-between gap-md">
+        <a href="../organizer-qr-scanner/QRScanner.html" class="inline-flex items-center gap-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to QR Scanner</span>
+        </a>
+        <button type="button" onclick="showToast(&#39;Downloading Analytics Report (CSV)&#39;)" class="inline-flex items-center gap-xs px-lg py-sm min-h-10 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Download Report</span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-md md:p-xl max-w-[1280px] w-full flex flex-col gap-xl">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Event Analytics &amp; Payouts</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-xs">Track ticket conversion, revenue trends, attendee demographics, and INR settlements.</p>
+        </div>
+
+        <!-- 4 Analytics KPIs -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-lg hover:border-light-primary/40 hover:shadow-sm transition-all min-w-0">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Ticket Sales</p>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums mt-xs">4,820</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-lg hover:border-light-primary/40 hover:shadow-sm transition-all min-w-0">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Net Revenue</p>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums mt-xs">₹38,42,500</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-lg hover:border-light-primary/40 hover:shadow-sm transition-all min-w-0">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Conversion Rate</p>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums mt-xs">6.8%</p>
+          </article>
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-lg hover:border-light-primary/40 hover:shadow-sm transition-all min-w-0">
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Avg. Order Value</p>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums mt-xs">₹2,480</p>
+          </article>
+        </section>
+
+        <!-- Demographics & Daily Bookings -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+          <article class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded-lg p-lg flex flex-col gap-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Daily Booking Velocity</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-sm py-xs rounded-full bg-light-primary-container text-light-on-primary-container">Last 7 Days</span>
+            </div>
+            <svg viewBox="0 0 560 190" class="w-full h-48" role="img" aria-label="Daily booking bar chart">
+              <line x1="20" y1="160" x2="530" y2="160" stroke="#E8EAF0" stroke-width="1"></line>
+              <line x1="20" y1="110" x2="530" y2="110" stroke="#E8EAF0" stroke-width="1" stroke-dasharray="4"></line>
+              <line x1="20" y1="60" x2="530" y2="60" stroke="#E8EAF0" stroke-width="1" stroke-dasharray="4"></line>
+              <rect x="30" y="90" width="44" height="70" rx="6" fill="#E4DFFF"></rect>
+              <rect x="100" y="65" width="44" height="95" rx="6" fill="#E4DFFF"></rect>
+              <rect x="170" y="50" width="44" height="110" rx="6" fill="#8067F5"></rect>
+              <rect x="240" y="75" width="44" height="85" rx="6" fill="#E4DFFF"></rect>
+              <rect x="310" y="35" width="44" height="125" rx="6" fill="#5B4BDB"></rect>
+              <rect x="380" y="25" width="44" height="135" rx="6" fill="#5B4BDB"></rect>
+              <rect x="450" y="45" width="44" height="115" rx="6" fill="#FF765E"></rect>
+              <text x="42" y="83" font-size="10" fill="#434659">140</text>
+              <text x="112" y="58" font-size="10" fill="#434659">190</text>
+              <text x="182" y="43" font-size="10" fill="#434659">220</text>
+              <text x="252" y="68" font-size="10" fill="#434659">170</text>
+              <text x="322" y="28" font-size="10" fill="#434659">250</text>
+              <text x="392" y="18" font-size="10" fill="#434659">270</text>
+              <text x="462" y="38" font-size="10" fill="#434659">230</text>
+              <text x="40" y="180" font-size="11" fill="#434659">Mon</text>
+              <text x="110" y="180" font-size="11" fill="#434659">Tue</text>
+              <text x="180" y="180" font-size="11" fill="#434659">Wed</text>
+              <text x="250" y="180" font-size="11" fill="#434659">Thu</text>
+              <text x="320" y="180" font-size="11" fill="#434659">Fri</text>
+              <text x="390" y="180" font-size="11" fill="#434659">Sat</text>
+              <text x="460" y="180" font-size="11" fill="#434659">Sun</text>
+            </svg>
+          </article>
+
+          <article id="payouts" class="lg:col-span-5 bg-light-surface border border-light-outline-variant rounded-lg p-lg flex flex-col gap-md">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Attendee Cities</h2>
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between"><span class="font-body text-body-md">Bengaluru</span><span class="font-mono text-mono-md tabular-nums">52%</span></div>
+              <div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-light-primary rounded-full" style="width: 52%"></div></div>
+              <div class="flex items-center justify-between"><span class="font-body text-body-md">Mumbai</span><span class="font-mono text-mono-md tabular-nums">24%</span></div>
+              <div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-light-secondary rounded-full" style="width: 24%"></div></div>
+              <div class="flex items-center justify-between"><span class="font-body text-body-md">Delhi NCR</span><span class="font-mono text-mono-md tabular-nums">15%</span></div>
+              <div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-light-accent rounded-full" style="width: 15%"></div></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-lg right-lg z-50 bg-light-on-surface text-light-surface px-lg py-md rounded-md shadow-lg flex items-center gap-sm">
+    <span class="material-symbols-outlined text-[18px] text-light-success" aria-hidden="true">check_circle</span>
+    <span id="toast-message" data-design-text-token="body-md" class="font-body text-body-md">Action completed</span>
+  </div>
+  <script>
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Booking Checkout — Eventify</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2223613f3c26f75a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-indigo': '#5B4BDB',
+        'electric-purple': '#8067F5',
+        'vibrant-coral': '#FF765E',
+        'soft-white': '#F8F9FC',
+        'dark-navy': '#171A2B',
+        'light-grey': '#E8EAF0',
+        'light-primary': '#5B4BDB',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4DFFF',
+        'light-on-primary-container': '#150066',
+        'light-secondary': '#8067F5',
+        'light-on-secondary': '#160050',
+        'light-secondary-container': '#E6DEFF',
+        'light-on-secondary-container': '#1B0062',
+        'light-accent': '#FF765E',
+        'light-on-accent': '#3F0300',
+        'light-accent-container': '#FFEDE9',
+        'light-on-accent-container': '#3F0300',
+        'light-success': '#22A06B',
+        'light-on-success': '#002112',
+        'light-success-container': '#C0FFD8',
+        'light-on-success-container': '#002112',
+        'light-warning': '#D97706',
+        'light-on-warning': '#2A2A2A',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#451A03',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEA',
+        'light-on-error-container': '#410002',
+        'light-background': '#F8F9FC',
+        'light-on-background': '#171A2B',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#171A2B',
+        'light-surface-variant': '#F0EFFF',
+        'light-on-surface-variant': '#434659',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FC',
+        'light-surface-container': '#F1F3F9',
+        'light-surface-container-high': '#E8EAF0',
+        'light-outline': '#73768B',
+        'light-outline-variant': '#E8EAF0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Focused Task-Flow Header (No distracting nav links) -->
+    <header class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1120px] mx-auto px-md md:px-lg h-[72px] flex items-center justify-between gap-md">
+        <a href="../event-details/EventDetails.html" class="inline-flex items-center gap-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Back to Event</span>
+        </a>
+
+        <div class="flex items-center gap-sm">
+          <div class="w-8 h-8 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Eventify Checkout</span>
+        </div>
+
+        <div class="hidden sm:flex items-center gap-xs text-light-on-surface">
+          <span class="material-symbols-outlined text-[18px] text-light-success" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">256-bit SSL Secure</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1120px] w-full mx-auto px-md md:px-lg py-xl">
+
+      <!-- 5-Step Booking Progress Indicator -->
+      <nav aria-label="Checkout Steps" class="bg-light-surface border border-light-outline-variant rounded-lg p-md mb-xl">
+        <ol class="grid grid-cols-2 sm:grid-cols-5 gap-sm">
+          <li class="flex items-center gap-xs text-light-on-surface">
+            <span class="w-6 h-6 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center font-label text-label-sm">1</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tickets</span>
+          </li>
+          <li class="flex items-center gap-xs text-light-on-surface">
+            <span class="w-6 h-6 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center font-label text-label-sm">2</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Attendee Info</span>
+          </li>
+          <li class="flex items-center gap-xs text-light-on-surface">
+            <span class="w-6 h-6 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center font-label text-label-sm">3</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Review</span>
+          </li>
+          <li class="flex items-center gap-xs text-light-primary">
+            <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm">4</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Payment</span>
+          </li>
+          <li class="flex items-center gap-xs text-light-on-surface-variant">
+            <span class="w-6 h-6 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center font-label text-label-sm">5</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Confirmation</span>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+        <!-- Left Column: Attendee Info + Payment Method -->
+        <div class="lg:col-span-7 flex flex-col gap-lg">
+
+          <!-- Attendee Summary Card -->
+          <section class="bg-light-surface border border-light-outline-variant rounded-lg p-lg flex flex-col gap-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Attendee Information</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-success-container bg-light-success-container px-sm py-xs rounded-full">Verified</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <label class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</span>
+                <input type="text" value="Aarav Mehta" class="px-md py-sm rounded-md bg-light-background border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Address</span>
+                <input type="email" value="aarav.mehta@example.in" class="px-md py-sm rounded-md bg-light-background border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-xs sm:col-span-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">WhatsApp / Mobile Number (for QR Ticket)</span>
+                <input type="tel" value="+91 98450 12345" class="px-md py-sm rounded-md bg-light-background border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+            </div>
+          </section>
+
+          <!-- Step 4: Payment Method (Indian Market) -->
+          <section class="bg-light-surface border border-light-outline-variant rounded-lg p-lg flex flex-col gap-md">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Select Payment Method</h2>
+
+            <!-- Payment Tabs -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-sm">
+              <button type="button" onclick="selectPayMethod(&#39;upi&#39;, this)" class="pay-tab p-sm rounded-md border-2 border-light-primary bg-light-primary-container/30 text-light-on-surface flex flex-col items-center gap-xs">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">qr_code_2</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">UPI</span>
+              </button>
+              <button type="button" onclick="selectPayMethod(&#39;card&#39;, this)" class="pay-tab p-sm rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant flex flex-col items-center gap-xs hover:border-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">credit_card</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Cards</span>
+              </button>
+              <button type="button" onclick="selectPayMethod(&#39;netbanking&#39;, this)" class="pay-tab p-sm rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant flex flex-col items-center gap-xs hover:border-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Net Banking</span>
+              </button>
+              <button type="button" onclick="selectPayMethod(&#39;wallet&#39;, this)" class="pay-tab p-sm rounded-md border border-light-outline-variant bg-light-background text-light-on-surface-variant flex flex-col items-center gap-xs hover:border-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Wallets</span>
+              </button>
+            </div>
+
+            <!-- UPI Panel -->
+            <div id="panel-upi" class="pay-panel p-md rounded-lg bg-light-background border border-light-outline-variant flex flex-col gap-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Pay instantly via Google Pay, PhonePe, Paytm, or BHIM UPI</p>
+              <label class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Enter UPI ID</span>
+                <input type="text" placeholder="aarav@okicici" class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+            </div>
+
+            <!-- Card Panel -->
+            <div id="panel-card" class="pay-panel hidden p-md rounded-lg bg-light-background border border-light-outline-variant flex flex-col gap-md">
+              <label class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Card Number</span>
+                <input type="text" placeholder="4532 •••• •••• 8910" class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+              <div class="grid grid-cols-2 gap-md">
+                <label class="flex flex-col gap-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Expiry (MM/YY)</span>
+                  <input type="text" placeholder="08/29" class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                </label>
+                <label class="flex flex-col gap-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">CVV</span>
+                  <input type="password" placeholder="•••" class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                </label>
+              </div>
+            </div>
+
+            <!-- Net Banking Panel -->
+            <div id="panel-netbanking" class="pay-panel hidden p-md rounded-lg bg-light-background border border-light-outline-variant flex flex-col gap-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Popular Indian Banks</span>
+              <select class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option>HDFC Bank</option>
+                <option>ICICI Bank</option>
+                <option>State Bank of India (SBI)</option>
+                <option>Axis Bank</option>
+                <option>Kotak Mahindra Bank</option>
+              </select>
+            </div>
+
+            <!-- Wallet Panel -->
+            <div id="panel-wallet" class="pay-panel hidden p-md rounded-lg bg-light-background border border-light-outline-variant flex flex-col gap-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Select Wallet</span>
+              <select class="px-md py-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option>Amazon Pay Balance</option>
+                <option>Paytm Wallet</option>
+                <option>PhonePe Wallet</option>
+              </select>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Right Column: Order Summary -->
+        <aside class="lg:col-span-5 bg-light-surface border border-light-outline-variant rounded-lg p-lg shadow-sm flex flex-col gap-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Order Summary</h2>
+
+          <div class="flex items-center gap-md pb-md border-b border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDetAfLaDe3lQ_uRQhVciqfeIhA8b-ukShIzYAeotZCj3bXNvJt7oTmRfA5W8zR-x52ELZtg1pCVswWPRSMAfdzq6z9q0RpwZusxmazz2YH1YAQ1ifv-rhzWUh3Mjw655a_TFhy-RmHNE32hhvcoAMvew10x-RRN9a3zQz5szxhVsdQ7bHYVAKvBQp9eyK6mpgp6SdlibYco81hjdGUHwt7skT9kZHmS35jU8T3DOsZ5fPWwxIM-FxC7pX9" alt="India AI &amp; SaaS Summit" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="2db785ab13a72ea2===../../images/event_tech_summit.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">India AI &amp; SaaS Summit 2026</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fri, 12 Dec · KTPO, Bengaluru</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-sm pb-md border-b border-light-outline-variant">
+            <div class="flex items-center justify-between">
+              <span id="summary-ticket-label" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">General Admission × 2</span>
+              <span id="summary-subtotal" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">₹3,998.00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Convenience Fee</span>
+              <span id="summary-fee" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">₹120.00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">GST (18% on fee)</span>
+              <span id="summary-gst" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">₹21.60</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Total Payable</span>
+            <span id="summary-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">₹4,139.60</span>
+          </div>
+
+          <a href="../booking-success/BookingSuccess.html" class="w-full inline-flex items-center justify-center gap-sm px-lg py-sm min-h-11 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95 transition-opacity">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+            <span id="pay-cta-label" data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Pay ₹4,139.60</span>
+          </a>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+            Instant QR ticket delivery to your email and WhatsApp after payment.
+          </p>
+        </aside>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script>
+    function selectPayMethod(method, btn) {
+      document.querySelectorAll('.pay-tab').forEach(t => {
+        t.classList.remove('border-2', 'border-light-primary', 'bg-light-primary-container/30', 'text-light-on-surface');
+        t.classList.add('border', 'border-light-outline-variant', 'bg-light-background', 'text-light-on-surface-variant');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant', 'bg-light-background', 'text-light-on-surface-variant');
+      btn.classList.add('border-2', 'border-light-primary', 'bg-light-primary-container/30', 'text-light-on-surface');
+
+      document.querySelectorAll('.pay-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + method).classList.remove('hidden');
+    }
+
+    (function hydrateCheckout() {
+      try {
+        const raw = sessionStorage.getItem('eventify_booking');
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (!data || !data.subtotal) return;
+        const parts = [];
+        if (data.counts.gen > 0) parts.push('General × ' + data.counts.gen);
+        if (data.counts.prem > 0) parts.push('Premium × ' + data.counts.prem);
+        if (data.counts.vip > 0) parts.push('VIP × ' + data.counts.vip);
+        const fee = data.totalTickets * 60;
+        const gst = +(fee * 0.18).toFixed(2);
+        const total = data.subtotal + fee + gst;
+        const fmt = n => '₹' + n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        document.getElementById('summary-ticket-label').textContent = parts.join(', ');
+        document.getElementById('summary-subtotal').textContent = fmt(data.subtotal);
+        document.getElementById('summary-fee').textContent = fmt(fee);
+        document.getElementById('summary-gst').textContent = fmt(gst);
+        document.getElementById('summary-total').textContent = fmt(total);
+        document.getElementById('pay-cta-label').textContent = 'Pay ' + fmt(total);
+        sessionStorage.setItem('eventify_confirmed', JSON.stringify({ summary: parts.join(', '), total: fmt(total) }));
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
